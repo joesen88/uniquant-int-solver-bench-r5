@@ -1,6 +1,6 @@
 # Integer-Exact Packed Solver Benchmark - Round 5 (v0.5)
 
-Day 5 of our 20-round daily benchmark series: breaking through the CPython bytecode ceiling with an unoptimized native C/Lean 4 shared kernel (`gcc -O0` via Python `ctypes`, zero external Python packages, `0` drift, `0 sorry`).
+Round 5 of benchmark series: breaking through the CPython bytecode ceiling with an unoptimized native C/Lean 4 shared kernel (`gcc -O0` via Python `ctypes`, zero external Python packages, `0` drift, `0 sorry`).
 
 ## Measured Results (Round 5 Native `-O0` vs. Float64 - Single CPU Core)
 
